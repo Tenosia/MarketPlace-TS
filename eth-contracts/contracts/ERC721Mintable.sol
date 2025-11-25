@@ -530,7 +530,7 @@ contract ERC721Metadata is ERC721Enumerable, usingOraclize {
     }
 
     function getBaseTokenURI() external view returns(string memory) {
-        return _symbol;
+        return _baseTokenURI;
     }
 
     function tokenURI(uint256 tokenId) external view returns (string memory) {
